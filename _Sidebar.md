@@ -3,6 +3,7 @@
   * [Normal Texture](https://github.com/papachefcool/lab-pbr/wiki/Normal-Texture-Details)
   * [Specular Texture](https://github.com/papachefcool/lab-pbr/wiki/Specular-Texture-Details)
   * [Porosity Examples](https://github.com/papachefcool/lab-pbr/wiki/Porosity-Examples)
+  * [Subsurface Examples](https://github.com/papachefcool/lab-pbr/wiki/Subsurface-Scattering-examples)
   * [Requirements ](https://github.com/papachefcool/lab-pbr/wiki/Implementation-Requirements)
 
 ### Supported Packs
