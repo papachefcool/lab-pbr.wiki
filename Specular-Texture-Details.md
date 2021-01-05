@@ -16,7 +16,11 @@
     Details about this range is provided below.
 
   **For texture artists** : This can be described as the minimal reflection strength of the material. So a low f0 value results in a less intense reflection when looking directly at the material while a higher f0 value causes a stronger and more visible reflection. Unlike traditional specularity however this is not a multiplier for the reflection strength, meaning that reflections at flat angles will always be stronger (called "Fresnel", more information about that here: [Principle of the Fresnel effect](https://www.researchgate.net/figure/Principle-of-the-Fresnel-effect-the-amount-of-reflection-on-a-reflective-surface-depends_fig3_319178578) )
-
+   * Examples of the intensity of f0 and the specular information can be seen in the following
+[![f0_0.png](https://i.postimg.cc/W4ZFL7f4/f0-0.png)](https://postimg.cc/hJSPVVnF) (255,0,0)
+[![f0-69.png](https://i.postimg.cc/B6cjtn39/f0-69.png)](https://postimg.cc/dk3sxvD4) (255,*69*,0)
+[![f0-138.png](https://i.postimg.cc/SRSJ9bQX/f0-138.png)](https://postimg.cc/tZcq0fxy) (255,138,0)
+[![f0-229.png](https://i.postimg.cc/Kj04rp40/f0-229.png)](https://postimg.cc/dk3sxvD4) (255,229,0)
 * ### Blue
   * #### On dielectrics:
     * Values from 0 to 64 represent porosity. Examples of the porosity effect can be found [here](https://github.com/rre36/lab-pbr/wiki/Porosity-Examples).
