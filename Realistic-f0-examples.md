@@ -1,0 +1,6 @@
+
+**These images are supposed to illustrate the how, at a low scale, the difference in f0 value does not cause much issue. The images us PapaChef's MegaReal pack and Hardtop's Vanillaccurate pack.**  ![f0-5.png](https://i.postimg.cc/RhZZ0NKc/f0-5.png)  (xxx, 5, 0)[![f0-10.png](https://i.postimg.cc/BvNWnNgV/f0-10.png)](https://postimg.cc/yJJpfm2m) (xxx, 10, 0)[![f0-15.png](https://i.postimg.cc/XJvRGF17/f0-15.png)](https://postimg.cc/XZTHtZ0T) (xxx, 15, 0) This is the "true" f0 value for this texture, however you'll notice how little the difference is between the other images.[ ![f0-20.png](https://i.postimg.cc/KjkCQby6/f0-20.png)](https://postimg.cc/5QJPNZyg) (xxx, 20, 0)[![f0-.25png](https://i.postimg.cc/W3fQM3xm/f0-25.png)](https://postimg.cc/Q914DX8V) (xxx, 25, 0)
+
+## What this means:
+
+Ultimately, most dielectrics, (materials that aren't metallic) have a similar f0 value, and because a small change in f0 value doesn't make much of a difference; we have the ability to be lazy and just put in a broad value. Let’s say a value of 10 or 11. Of course, there are exceptions, and you can definitely be more realistic when it comes to the value of individual materials, but for the most part, choosing a low number between 9 and 12 should look realistic enough.
