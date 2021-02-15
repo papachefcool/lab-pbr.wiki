@@ -6,7 +6,9 @@
   * [AO Examples](https://github.com/papachefcool/lab-pbr/wiki/AO-examples)
   * [Subsurface Examples](https://github.com/papachefcool/lab-pbr/wiki/Subsurface-Scattering-examples)
   * [f0 examples](https://github.com/papachefcool/lab-pbr/wiki/f0-examples)
+  * [Realistic f0 examples](https://github.com/papachefcool/lab-pbr/wiki/Realistic-f0-exampless)
   * [Requirements ](https://github.com/papachefcool/lab-pbr/wiki/Implementation-Requirements)
+
 
 ### Supported Packs
   * [Shader Packs](https://github.com/papachefcool/lab-pbr/wiki/Shader-Packs)
